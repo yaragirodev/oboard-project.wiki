@@ -134,7 +134,7 @@ eno1: flags=<...><UP,BROADCAST,RUNNING,MULTICAST>  mtu <...>
 
 Введите пароль, заданный ранее в `vncserver :1`.
 
-![viewerGUI](tigervncviewer.png)
+![viewerGUI](https://github.com/yaragirodev/oboard-project/blob/main/instructions/tigervncviewer.png?raw=true)
 
 ---
 
@@ -176,7 +176,7 @@ brew install tigervnc-viewer
 
 #### После подключения
 
-![lxterm](lxterm.png)
+![lxterm](https://github.com/yaragirodev/oboard-project/blob/main/instructions/lxterm.png?raw=true)
 
 Откройте LXTerminal и выполните:
 
@@ -186,7 +186,7 @@ git clone https://github.com/yaragirodev/oboard-project.git
 
 Далее откройте файловый менеджер (PCManFM) и перейдите в папку `oboard-project`:
 
-![pcman-folder](folders.png)
+![pcman-folder](https://github.com/yaragirodev/oboard-project/blob/main/instructions/folders.png?raw=true)
 
 При желании можно удалить папку `instructions`, если вы всё уже знаете.
 
@@ -233,7 +233,7 @@ Firefox откроется в режиме киоска с интерфейсо�
 3. Введите пароль от VNC.
 4. Сохраните подключение и выберите его в списке.
 
-![avnc\_login](avnc1.png)
+![avnc\_login](https://github.com/yaragirodev/oboard-project/blob/main/instructions/avnc1.png?raw=true)
 
 После подключения вы увидите LXDE прямо на экране устройства.
 
