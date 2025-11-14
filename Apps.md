@@ -17,9 +17,9 @@ It should look something like this:
             "id": "ID",
             "name": "NAME",
             "author": "AUTHOR",
-            "zip_url": "https://github.com/yaragirodev/oboard-apps/raw/refs/heads/main/mesh/app.zip",
-            "icon_url": "https://github.com/yaragirodev/oboard-apps/blob/main/mesh/icon.png?raw=true",
+            "zip_url": "RAWLINKTOZIP",
+            "icon_url": "RAWLINKTOICON",
             "version": "1.0",
-            "description": "Московский электронный дневник для Oboard! (на самом деле это просто редирект на сайт)"
+            "description": "DESCRIPTION)"
         }
 ```
