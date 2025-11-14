@@ -23,3 +23,10 @@ It should look something like this:
             "description": "DESCRIPTION)"
         }
 ```
+
+## How to submit?
+In order to offer your application for addition to the Oboard application repository, you need to create a Pull Request from your fork. You will need to write there:
+
+1. Application Name
+2. What does it do
+3. And write whether you have tested it for performance or not.
