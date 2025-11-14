@@ -20,7 +20,7 @@ It should look something like this:
             "zip_url": "RAWLINKTOZIP",
             "icon_url": "RAWLINKTOICON",
             "version": "1.0",
-            "description": "DESCRIPTION)"
+            "description": "DESCRIPTION"
         }
 ```
 
