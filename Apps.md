@@ -11,3 +11,15 @@ Make a fork of the oboard-apps repository, in it, create a folder with the name 
 Next, open the applist file.json, and add information about your application there. 
 
 It should look something like this:
+
+```json
+        {
+            "id": "ID",
+            "name": "NAME",
+            "author": "AUTHOR",
+            "zip_url": "https://github.com/yaragirodev/oboard-apps/raw/refs/heads/main/mesh/app.zip",
+            "icon_url": "https://github.com/yaragirodev/oboard-apps/blob/main/mesh/icon.png?raw=true",
+            "version": "1.0",
+            "description": "Московский электронный дневник для Oboard! (на самом деле это просто редирект на сайт)"
+        }
+```
